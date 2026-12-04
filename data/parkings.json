@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-04T01:57:35+08:00",
+  "generated_at": "2026-12-05T07:03:51+08:00",
   "source_url": "https://tcparking.taichung.gov.tw/ParkWeb/Pages/PublicService/LoveCardSchedule",
   "page_updated": "2026-12-04",
-  "scraped_at": "2026-12-04T01:57:35+08:00",
-  "count": 302,
-  "geocoded": 302,
-  "approx": 144,
+  "scraped_at": "2026-12-05T07:03:46+08:00",
+  "count": 303,
+  "geocoded": 303,
+  "approx": 145,
   "districts": [
     "中區",
     "中南屯區",
@@ -4116,6 +4116,20 @@
       "address": "臺中市霧峰區新生路與新生路 97 巷",
       "lat": 24.061698,
       "lng": 120.700272,
+      "precision": "DISTRICT",
+      "geo_source": "nominatim",
+      "approx": true
+    },
+    {
+      "id": "草悟廣場地下停車場(觀旅局)|臺中市西區民龍里3鄰英才路534號",
+      "seq": "303",
+      "name": "草悟廣場地下停車場(觀旅局)",
+      "access": "車辨進，多卡通出",
+      "location": "臺中市西區民龍里3鄰英才路534號",
+      "district": "西區",
+      "address": "臺中市西區民龍里3鄰英才路534號",
+      "lat": 24.14138,
+      "lng": 120.67104,
       "precision": "DISTRICT",
       "geo_source": "nominatim",
       "approx": true

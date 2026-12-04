@@ -3661,5 +3661,16 @@
     "source": "nominatim",
     "v": 2,
     "cached_at": "2026-12-02T21:42:55+08:00"
+  },
+  "草悟廣場地下停車場(觀旅局)|臺中市西區民龍里3鄰英才路534號": {
+    "lat": 24.14138,
+    "lng": 120.67104,
+    "precision": "DISTRICT",
+    "approx": true,
+    "matched": "西區",
+    "formatted": "西區, 臺中市, 403, 臺灣",
+    "source": "nominatim",
+    "v": 2,
+    "cached_at": "2026-12-05T07:03:50+08:00"
   }
 }
